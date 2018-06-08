@@ -33,6 +33,7 @@ This creates a new ssh key, using the provided email as a label.
 Generating public/private rsa key pair.
 When you're prompted to "Enter a file in which to save the key," press Enter. This accepts the default file location.
 
+please create a empty file "id_rsa.txt" and keep in the folder.
  3>Enter a file in which to save the key (/c/Users/you/.ssh/id_rsa):[Press enter]
 At the prompt, type a secure passphrase. For more information, see "Working with SSH key passphrases".
 Enter passphrase (empty for no passphrase): [Type a passphrase]
